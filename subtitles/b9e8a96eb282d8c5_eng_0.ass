@@ -1,0 +1,695 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.58,0:00:02.21,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:02.25,0:00:04.55,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:04.58,0:00:07.73,Default,,0,0,0,,[DING DING DING DING]
+Dialogue: 0,0:00:10.05,0:00:11.85,Default,,0,0,0,,>> OK. QUESTION 6--"WHO
+Dialogue: 0,0:00:11.88,0:00:13.25,Default,,0,0,0,,DISCOVERED AMERICA?"
+Dialogue: 0,0:00:13.28,0:00:16.35,Default,,0,0,0,,UH, GIANT FLYING LIZARDS.
+Dialogue: 0,0:00:16.38,0:00:17.58,Default,,0,0,0,,>> RAY RAY.
+Dialogue: 0,0:00:17.61,0:00:18.84,Default,,0,0,0,,>> WHAT? WERE YOU THERE?
+Dialogue: 0,0:00:18.88,0:00:20.48,Default,,0,0,0,,GO AHEAD. PROVE ME WRONG.
+Dialogue: 0,0:00:20.52,0:00:21.42,Default,,0,0,0,,>> RAY RAY, WHY ARE YOU DOING
+Dialogue: 0,0:00:21.45,0:00:22.62,Default,,0,0,0,,YOUR HOMEWORK NOW?
+Dialogue: 0,0:00:22.65,0:00:23.88,Default,,0,0,0,,>> THERE WAS A BOOMFIST ANIMATED
+Dialogue: 0,0:00:23.91,0:00:25.01,Default,,0,0,0,,SPECIAL ON LAST NIGHT.
+Dialogue: 0,0:00:25.05,0:00:26.25,Default,,0,0,0,,WHAT? WAS I NOT SUPPOSED TO
+Dialogue: 0,0:00:26.28,0:00:27.31,Default,,0,0,0,,WATCH IT?
+Dialogue: 0,0:00:27.35,0:00:28.72,Default,,0,0,0,,YOU DON'T MAKE SENSE.
+Dialogue: 0,0:00:28.75,0:00:29.72,Default,,0,0,0,,>> WELL, YOU COULD'VE DONE YOUR
+Dialogue: 0,0:00:29.75,0:00:31.45,Default,,0,0,0,,HOMEWORK AND TAPED THAT.
+Dialogue: 0,0:00:31.48,0:00:32.81,Default,,0,0,0,,>> YEAH, AND THEN I WOULD'VE HAD
+Dialogue: 0,0:00:32.85,0:00:34.45,Default,,0,0,0,,TO WAIT UNTIL TODAY TO WATCH IT.
+Dialogue: 0,0:00:34.48,0:00:36.28,Default,,0,0,0,,DUH.
+Dialogue: 0,0:00:36.31,0:00:37.91,Default,,0,0,0,,I TELL YOU, SOMETIMES I DON'T
+Dialogue: 0,0:00:37.95,0:00:39.45,Default,,0,0,0,,KNOW WHAT SHE'S TALKING ABOUT.
+Dialogue: 0,0:00:39.48,0:00:40.71,Default,,0,0,0,,>> RAY RAY.
+Dialogue: 0,0:00:40.75,0:00:43.15,Default,,0,0,0,,>> I'M DOING THE HOMEWORK, OK?
+Dialogue: 0,0:00:43.18,0:00:44.28,Default,,0,0,0,,I'M ALL OVER THIS.
+Dialogue: 0,0:00:44.31,0:00:45.18,Default,,0,0,0,,I'M ON THE CASE.
+Dialogue: 0,0:00:45.21,0:00:46.34,Default,,0,0,0,,I'M FIRING WITH ALL CYLINDERS.
+Dialogue: 0,0:00:46.38,0:00:47.61,Default,,0,0,0,,I'M MOTIVATED WITH A CAPITAL
+Dialogue: 0,0:00:47.65,0:00:48.48,Default,,0,0,0,,"MO."
+Dialogue: 0,0:00:48.52,0:00:49.39,Default,,0,0,0,,>> DUDE, REMBER THAT PART
+Dialogue: 0,0:00:49.41,0:00:50.41,Default,,0,0,0,,WHERE BOOMFIST BLASTED THOSE
+Dialogue: 0,0:00:50.45,0:00:51.78,Default,,0,0,0,,CYBERNETIC BEAVERS OFF THE TOP
+Dialogue: 0,0:00:51.81,0:00:52.74,Default,,0,0,0,,OF THE BLIMP?
+Dialogue: 0,0:00:52.78,0:00:54.78,Default,,0,0,0,,>> MAN! AND THEN WHEN HE BLEW A
+Dialogue: 0,0:00:54.81,0:00:56.04,Default,,0,0,0,,HOLE IN THE BLIMP AND SURFED
+Dialogue: 0,0:00:56.08,0:00:57.38,Default,,0,0,0,,THAT BAD BOY TO THEIR LEADER'S
+Dialogue: 0,0:00:57.41,0:00:58.84,Default,,0,0,0,,SECRET MOUNTAIN HIDEAWAY AND
+Dialogue: 0,0:00:58.88,0:01:00.51,Default,,0,0,0,,WHALED ON HIS BUTT LIKE HE WAS A
+Dialogue: 0,0:01:00.55,0:01:02.72,Default,,0,0,0,,PINATA AT A BIKER RALLY?
+Dialogue: 0,0:01:02.75,0:01:04.02,Default,,0,0,0,,HO HO HO!
+Dialogue: 0,0:01:04.05,0:01:07.08,Default,,0,0,0,,IT WAS SO AWESOME, AND THE PART
+Dialogue: 0,0:01:07.11,0:01:09.28,Default,,0,0,0,,WHERE HE--
+Dialogue: 0,0:01:09.31,0:01:10.94,Default,,0,0,0,,CAPITAL "MO."
+Dialogue: 0,0:01:10.98,0:01:14.25,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:01:14.28,0:01:15.41,Default,,0,0,0,,>> UH...
+Dialogue: 0,0:01:15.45,0:01:17.58,Default,,0,0,0,,OH, UH, I GOT TO GO HOME, GUYS.
+Dialogue: 0,0:01:17.61,0:01:20.41,Default,,0,0,0,,I FORGOT MY, UH, GYM CLOTHES.
+Dialogue: 0,0:01:20.45,0:01:21.62,Default,,0,0,0,,>> JUNE, WE DON'T HAVE GYM
+Dialogue: 0,0:01:21.65,0:01:22.58,Default,,0,0,0,,TODAY.
+Dialogue: 0,0:01:22.61,0:01:24.11,Default,,0,0,0,,>> WELL, YEAH, BUT, UM, I HEARD
+Dialogue: 0,0:01:24.15,0:01:25.62,Default,,0,0,0,,WE MIGHT HAVE A POP QUIZ ON
+Dialogue: 0,0:01:25.65,0:01:27.05,Default,,0,0,0,,KICKBALL.
+Dialogue: 0,0:01:27.08,0:01:28.38,Default,,0,0,0,,>> WHAT? THEY CAN'T DO THAT.
+Dialogue: 0,0:01:28.41,0:01:29.48,Default,,0,0,0,,CAN THEY DO THAT?
+Dialogue: 0,0:01:29.52,0:01:30.69,Default,,0,0,0,,WAAH! HOLD THE BUS.
+Dialogue: 0,0:01:30.71,0:01:33.64,Default,,0,0,0,,I'LL BE BACK IN 5 MINUTES.
+Dialogue: 0,0:01:33.68,0:01:34.91,Default,,0,0,0,,>> DID I MISS SOMETHING?
+Dialogue: 0,0:01:34.95,0:01:36.45,Default,,0,0,0,,>> ALWAYS.
+Dialogue: 0,0:01:47.31,0:01:50.14,Default,,0,0,0,,>> HUH!
+Dialogue: 0,0:01:50.18,0:01:54.88,Default,,0,0,0,,UHH!
+Dialogue: 0,0:01:54.91,0:01:56.38,Default,,0,0,0,,>> GRR...
+Dialogue: 0,0:01:56.41,0:01:57.31,Default,,0,0,0,,[ROAR]
+Dialogue: 0,0:02:02.31,0:02:03.21,Default,,0,0,0,,[ROAR]
+Dialogue: 0,0:02:07.48,0:02:08.41,Default,,0,0,0,,>> WHY DON'T YOU PICK ON
+Dialogue: 0,0:02:08.45,0:02:11.18,Default,,0,0,0,,SOMEBODY YOUR OWN SMELL?
+Dialogue: 0,0:02:11.21,0:02:12.61,Default,,0,0,0,,YOU OK, LITTLE FELLA?
+Dialogue: 0,0:02:12.65,0:02:17.45,Default,,0,0,0,,>> NO. YOU RUINED THE SHOT.
+Dialogue: 0,0:02:17.48,0:02:19.68,Default,,0,0,0,,>> OH, PISH POSH. SORRY, PEOPLE.
+Dialogue: 0,0:02:19.71,0:02:21.64,Default,,0,0,0,,PLEASE, LET'S TAKE IT FROM THE
+Dialogue: 0,0:02:21.68,0:02:22.81,Default,,0,0,0,,TOP.
+Dialogue: 0,0:02:22.85,0:02:24.08,Default,,0,0,0,,[BELL RINGS]
+Dialogue: 0,0:02:24.11,0:02:25.74,Default,,0,0,0,,[CAMERA WHIRS]
+Dialogue: 0,0:02:25.78,0:02:28.78,Default,,0,0,0,,[BEEP BEEP BEEP]
+Dialogue: 0,0:02:28.81,0:02:29.94,Default,,0,0,0,,>> ♪ IN A WORLD FULL
+Dialogue: 0,0:02:29.98,0:02:31.95,Default,,0,0,0,,OF MONSTERS AND DEMONS
+Dialogue: 0,0:02:31.98,0:02:33.61,Default,,0,0,0,,JUNE IS THE ONLY ONE
+Dialogue: 0,0:02:33.65,0:02:34.68,Default,,0,0,0,,WHO SEES THEM
+Dialogue: 0,0:02:34.71,0:02:35.71,Default,,0,0,0,,WHEN EVIL BEASTS START
+Dialogue: 0,0:02:35.75,0:02:37.45,Default,,0,0,0,,THEIR PLOTTING AND SCHEMING
+Dialogue: 0,0:02:37.48,0:02:38.58,Default,,0,0,0,,SHE KICKS BUTT
+Dialogue: 0,0:02:38.61,0:02:39.91,Default,,0,0,0,,AND SENDS 'EM HOME SCREAMING
+Dialogue: 0,0:02:39.95,0:02:43.12,Default,,0,0,0,,SENDS 'EM HOME SCREAMING
+Dialogue: 0,0:02:43.15,0:02:44.55,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:02:44.58,0:02:45.98,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:02:46.01,0:02:47.24,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:02:47.28,0:02:48.85,Default,,0,0,0,,YOU CAN'T STOP THE GIRL
+Dialogue: 0,0:02:48.88,0:02:50.25,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:02:50.28,0:02:51.61,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:02:51.65,0:02:52.68,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:02:52.71,0:02:54.41,Default,,0,0,0,,YOU CAN'T STOP THE GIRL
+Dialogue: 0,0:02:54.45,0:02:55.45,Default,,0,0,0,,WHEN CRAZY CREATURES COME
+Dialogue: 0,0:02:55.48,0:02:57.05,Default,,0,0,0,,JUNE HAS TO STOP THEM
+Dialogue: 0,0:02:57.08,0:02:58.08,Default,,0,0,0,,SHE'D BE HAPPY
+Dialogue: 0,0:02:58.11,0:02:59.98,Default,,0,0,0,,IF IT WASN'T HER PROBLEM
+Dialogue: 0,0:03:00.01,0:03:01.01,Default,,0,0,0,,BUT SHE'S THE ONE
+Dialogue: 0,0:03:01.05,0:03:02.42,Default,,0,0,0,,WHO HAS TO RESOLVE THEM
+Dialogue: 0,0:03:02.45,0:03:05.72,Default,,0,0,0,,HAS TO RESOLVE THEM
+Dialogue: 0,0:03:05.75,0:03:07.18,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:03:07.21,0:03:09.74,Default,,0,0,0,,GO, GO
+Dialogue: 0,0:03:09.78,0:03:13.53,Default,,0,0,0,,YOU CAN'T STOP THE GIRL ♪
+Dialogue: 0,0:03:17.21,0:03:19.41,Default,,0,0,0,,>> UM ,EXCUSE ME, BUT WHAT'S
+Dialogue: 0,0:03:19.45,0:03:21.35,Default,,0,0,0,,GOING ON HERE?
+Dialogue: 0,0:03:21.38,0:03:23.05,Default,,0,0,0,,WHY ARE YOU GUYS MESSING WITH
+Dialogue: 0,0:03:23.08,0:03:24.25,Default,,0,0,0,,MONSTERS?
+Dialogue: 0,0:03:24.28,0:03:25.38,Default,,0,0,0,,>> MESSING WITH?
+Dialogue: 0,0:03:25.41,0:03:26.51,Default,,0,0,0,,OH, NO, MY DEAR.
+Dialogue: 0,0:03:26.55,0:03:28.72,Default,,0,0,0,,WE'RE OBSERVING, LEARNING.
+Dialogue: 0,0:03:28.75,0:03:30.15,Default,,0,0,0,,WE CAPTURE THE FASCINATING
+Dialogue: 0,0:03:30.18,0:03:31.71,Default,,0,0,0,,EXPLOITS OF MONSTERS IN THEIR
+Dialogue: 0,0:03:31.75,0:03:33.98,Default,,0,0,0,,NATURAL HABITATS AS PART OF OUR
+Dialogue: 0,0:03:34.01,0:03:36.04,Default,,0,0,0,,SHOW "THE MAGICAL WORLD OF
+Dialogue: 0,0:03:36.08,0:03:38.81,Default,,0,0,0,,MONSTERS."
+Dialogue: 0,0:03:38.85,0:03:40.55,Default,,0,0,0,,>> NEVER HEARD OF IT.
+Dialogue: 0,0:03:40.58,0:03:41.61,Default,,0,0,0,,>> NOBODY HAS.
+Dialogue: 0,0:03:41.65,0:03:42.85,Default,,0,0,0,,NO ONE WATCHES IT.
+Dialogue: 0,0:03:42.88,0:03:44.61,Default,,0,0,0,,OUR SHOW STINKS.
+Dialogue: 0,0:03:44.65,0:03:45.88,Default,,0,0,0,,>> NO, IT DOES NOT NOT STINK,
+Dialogue: 0,0:03:45.91,0:03:46.81,Default,,0,0,0,,MICHAEL.
+Dialogue: 0,0:03:46.85,0:03:47.95,Default,,0,0,0,,WE JUST NEED TO FIND OUR
+Dialogue: 0,0:03:47.98,0:03:49.15,Default,,0,0,0,,AUDIENCE.
+Dialogue: 0,0:03:49.18,0:03:50.11,Default,,0,0,0,,>> YEAH? WELL, THEY'RE HIDING
+Dialogue: 0,0:03:50.15,0:03:51.82,Default,,0,0,0,,PRETTY GOOD AT THIS POINT.
+Dialogue: 0,0:03:51.85,0:03:52.95,Default,,0,0,0,,>> OK. SO LET ME GET THIS
+Dialogue: 0,0:03:52.98,0:03:53.91,Default,,0,0,0,,STRAIGHT.
+Dialogue: 0,0:03:53.95,0:03:55.72,Default,,0,0,0,,YOU GUYS AGITATE MONSTERS AND
+Dialogue: 0,0:03:55.75,0:03:58.08,Default,,0,0,0,,THEN FILM IT FOR A TV SHOW?
+Dialogue: 0,0:03:58.11,0:03:58.94,Default,,0,0,0,,>> HA HA HA!
+Dialogue: 0,0:03:58.98,0:03:59.81,Default,,0,0,0,,NO, NO, NO, NO, NO.
+Dialogue: 0,0:03:59.85,0:04:02.32,Default,,0,0,0,,WE DON'T AGITATE. WE ENGAGE.
+Dialogue: 0,0:04:02.35,0:04:03.75,Default,,0,0,0,,WE SEEK OUT ALL MANNER OF
+Dialogue: 0,0:04:03.78,0:04:05.75,Default,,0,0,0,,MAGICAL CREATURES, CREEP UP ON
+Dialogue: 0,0:04:05.78,0:04:07.71,Default,,0,0,0,,THEM, AND SCREAM, "HELLO, MR.
+Dialogue: 0,0:04:07.75,0:04:08.85,Default,,0,0,0,,MONSTER!
+Dialogue: 0,0:04:08.88,0:04:11.21,Default,,0,0,0,,WHAT'S IT LIKE IN YOUR WORLD?"
+Dialogue: 0,0:04:11.25,0:04:12.38,Default,,0,0,0,,>> OH. HUH.
+Dialogue: 0,0:04:12.41,0:04:14.34,Default,,0,0,0,,A NATURE SHOW ABOUT MONSTERS.
+Dialogue: 0,0:04:14.38,0:04:15.88,Default,,0,0,0,,HMM, THAT'S SWEET.
+Dialogue: 0,0:04:15.91,0:04:17.18,Default,,0,0,0,,>> AND MORE BORING THAN WHALE
+Dialogue: 0,0:04:17.21,0:04:18.38,Default,,0,0,0,,SNOT.
+Dialogue: 0,0:04:18.41,0:04:20.04,Default,,0,0,0,,LAST WEEK, WE SHOT 6 HOURS OF
+Dialogue: 0,0:04:20.08,0:04:22.18,Default,,0,0,0,,MIGRATING ROCK TROLLS, WHICH WAS
+Dialogue: 0,0:04:22.21,0:04:23.78,Default,,0,0,0,,A REAL PIP BECAUSE ROCK TROLLS
+Dialogue: 0,0:04:23.81,0:04:25.24,Default,,0,0,0,,DON'T ACTUALLY MOVE SINCE
+Dialogue: 0,0:04:25.28,0:04:27.21,Default,,0,0,0,,THEY'RE MADE OF ROCK.
+Dialogue: 0,0:04:27.25,0:04:28.42,Default,,0,0,0,,>> NEGATIVITY DOESN'T HELP,
+Dialogue: 0,0:04:28.45,0:04:29.88,Default,,0,0,0,,MICHAEL.
+Dialogue: 0,0:04:29.91,0:04:31.74,Default,,0,0,0,,>> GUYS, AS MUCH AS I APPRECIATE
+Dialogue: 0,0:04:31.78,0:04:33.38,Default,,0,0,0,,YOU REACHING OUT TO THE MONSTER
+Dialogue: 0,0:04:33.41,0:04:35.24,Default,,0,0,0,,COMMUNITY, I'M GONNA HAVE TO ASK
+Dialogue: 0,0:04:35.28,0:04:37.15,Default,,0,0,0,,YOU TO STOP, ALL RIGHT?
+Dialogue: 0,0:04:37.18,0:04:39.18,Default,,0,0,0,,IT'S TOO DANGEROUS, OK?
+Dialogue: 0,0:04:39.21,0:04:41.24,Default,,0,0,0,,>> WHAT? OH, NO.
+Dialogue: 0,0:04:41.28,0:04:42.55,Default,,0,0,0,,NO, NO, NO, NO, MY DEAR.
+Dialogue: 0,0:04:42.58,0:04:43.75,Default,,0,0,0,,YOU CAN'T.
+Dialogue: 0,0:04:43.78,0:04:45.52,Default,,0,0,0,,YOU SIMPLY CAN'T JUST ASK ME TO
+Dialogue: 0,0:04:45.55,0:04:47.35,Default,,0,0,0,,DROP MY WHOLE ENDEAVOR.
+Dialogue: 0,0:04:47.38,0:04:49.05,Default,,0,0,0,,I'VE DEVOTED YEARS OF MY LIFE TO
+Dialogue: 0,0:04:49.08,0:04:53.35,Default,,0,0,0,,THE PURSUIT OF--OF--OF--
+Dialogue: 0,0:04:53.38,0:04:56.25,Default,,0,0,0,,AH, YES.
+Dialogue: 0,0:04:56.28,0:04:59.35,Default,,0,0,0,,OK. SURE. YOU'VE GOT IT, JUNE.
+Dialogue: 0,0:04:59.38,0:05:01.75,Default,,0,0,0,,SMASHING IDEA. THE SHOW IS OVER.
+Dialogue: 0,0:05:01.78,0:05:03.01,Default,,0,0,0,,>> OK, THEN.
+Dialogue: 0,0:05:03.05,0:05:06.42,Default,,0,0,0,,WELL, YOU GUYS TAKE CARE.
+Dialogue: 0,0:05:06.45,0:05:07.75,Default,,0,0,0,,>> CANCELING THIS TRAIN WRECK IS
+Dialogue: 0,0:05:07.78,0:05:09.41,Default,,0,0,0,,A GOOD CALL, JONATHAN.
+Dialogue: 0,0:05:09.45,0:05:11.05,Default,,0,0,0,,YOU FINALLY GOT SMART.
+Dialogue: 0,0:05:11.08,0:05:13.58,Default,,0,0,0,,>> OH, MY DEAR COHORT, YOU HAVE
+Dialogue: 0,0:05:13.61,0:05:16.98,Default,,0,0,0,,NO IDEA HOW SMART.
+Dialogue: 0,0:05:17.01,0:05:19.14,Default,,0,0,0,,I THINK WE JUST FOUND OURSELVES
+Dialogue: 0,0:05:19.18,0:05:22.31,Default,,0,0,0,,A NEW SHOW WITH A SPUNKY NEW
+Dialogue: 0,0:05:22.35,0:05:23.65,Default,,0,0,0,,STAR.
+Dialogue: 0,0:05:23.68,0:05:25.08,Default,,0,0,0,,>> OH? OH.
+Dialogue: 0,0:05:25.11,0:05:26.21,Default,,0,0,0,,OH, YOU MEAN A SHOW ABOUT
+Dialogue: 0,0:05:26.25,0:05:28.32,Default,,0,0,0,,JUNIPER LEE FIGHTING MONSTERS.
+Dialogue: 0,0:05:28.35,0:05:30.28,Default,,0,0,0,,>> OOH, I LIKE THAT EVEN BETTER.
+Dialogue: 0,0:05:30.31,0:05:31.64,Default,,0,0,0,,CAPITAL IDEA.
+Dialogue: 0,0:05:31.68,0:05:33.18,Default,,0,0,0,,I WAS THINKING ABOUT A PROGRAM
+Dialogue: 0,0:05:33.21,0:05:35.64,Default,,0,0,0,,WHERE A MONKEY IS PRESIDENT, BUT
+Dialogue: 0,0:05:35.68,0:05:37.21,Default,,0,0,0,,JUNIPER FIGHTING MONSTERS,
+Dialogue: 0,0:05:37.25,0:05:40.15,Default,,0,0,0,,THAT'S JUST SMASHING GOOD.
+Dialogue: 0,0:05:40.18,0:05:41.41,Default,,0,0,0,,SO WE'LL TABLE THE WHOLE MONKEY
+Dialogue: 0,0:05:41.45,0:05:42.88,Default,,0,0,0,,PRESIDENT THING FOR A WHILE.
+Dialogue: 0,0:05:42.91,0:05:45.08,Default,,0,0,0,,IT STILL NEEDS A SOLID HOOK.
+Dialogue: 0,0:05:45.11,0:05:46.01,Default,,0,0,0,,>> YOU'RE AN IDIOT.
+Dialogue: 0,0:05:46.05,0:05:46.82,Default,,0,0,0,,>> YES, YES.
+Dialogue: 0,0:05:46.85,0:05:50.00,Default,,0,0,0,,VERY GOOD, VERY GOOD.
+Dialogue: 0,0:05:52.08,0:05:53.68,Default,,0,0,0,,>> OH, WELL, THEY MEANT WELL,
+Dialogue: 0,0:05:53.71,0:05:55.11,Default,,0,0,0,,BUT I TOLD THEM, TRYING TO FILM
+Dialogue: 0,0:05:55.15,0:05:56.68,Default,,0,0,0,,WILD MONSTERS IS JUST TOO
+Dialogue: 0,0:05:56.71,0:05:57.61,Default,,0,0,0,,DANGEROUS.
+Dialogue: 0,0:05:57.65,0:05:58.78,Default,,0,0,0,,>> OH, I'VE SEEN THE SHOW.
+Dialogue: 0,0:05:58.81,0:06:00.28,Default,,0,0,0,,YOU DID THEM A FAVOR.
+Dialogue: 0,0:06:00.31,0:06:01.31,Default,,0,0,0,,IT HAD ALL THE EXCITEMENT OF
+Dialogue: 0,0:06:01.35,0:06:02.88,Default,,0,0,0,,SHAVING THE BACK OF A VIBRATING
+Dialogue: 0,0:06:02.91,0:06:05.08,Default,,0,0,0,,ELK DEMON, WHICH THEY DID A
+Dialogue: 0,0:06:05.11,0:06:07.08,Default,,0,0,0,,SPECIAL ON IN 3 PARTS.
+Dialogue: 0,0:06:07.11,0:06:08.21,Default,,0,0,0,,IT WAS SAD.
+Dialogue: 0,0:06:08.25,0:06:09.25,Default,,0,0,0,,>> WAIT, WAIT, WAIT.
+Dialogue: 0,0:06:09.28,0:06:12.01,Default,,0,0,0,,THERE'S A CHANNEL ABOUT
+Dialogue: 0,0:06:12.05,0:06:13.55,Default,,0,0,0,,MONSTERS?
+Dialogue: 0,0:06:13.58,0:06:15.98,Default,,0,0,0,,>> WELL, YEAH--CHANNEL 1,002.
+Dialogue: 0,0:06:16.01,0:06:18.94,Default,,0,0,0,,>> WE HAVE 1,002 CHANNELS?
+Dialogue: 0,0:06:18.98,0:06:20.68,Default,,0,0,0,,>> YEAH. EVERYTHING OVER 300 IS
+Dialogue: 0,0:06:20.71,0:06:21.94,Default,,0,0,0,,MAGIC TELEVISION.
+Dialogue: 0,0:06:21.98,0:06:23.25,Default,,0,0,0,,>> HUH?
+Dialogue: 0,0:06:23.28,0:06:24.71,Default,,0,0,0,,WHAT'S THE MATTER WITH YOU
+Dialogue: 0,0:06:24.75,0:06:25.58,Default,,0,0,0,,PEOPLE?
+Dialogue: 0,0:06:25.61,0:06:26.91,Default,,0,0,0,,WHY DIDN'T I KNOW ABOUT THIS?
+Dialogue: 0,0:06:26.95,0:06:28.55,Default,,0,0,0,,I COULD'VE BEEN WATCHING MAGIC
+Dialogue: 0,0:06:28.58,0:06:30.85,Default,,0,0,0,,TV ALL THIS TIME INSTEAD OF
+Dialogue: 0,0:06:30.88,0:06:35.25,Default,,0,0,0,,WASTING MY LIFE GOING TO SCHOOL?
+Dialogue: 0,0:06:35.28,0:06:37.45,Default,,0,0,0,,>> IT'S "ZOMBIE DANCE PARTY
+Dialogue: 0,0:06:37.48,0:06:39.05,Default,,0,0,0,,5000."
+Dialogue: 0,0:06:39.08,0:06:40.45,Default,,0,0,0,,COME ON DOWN AND GRIND IT TILL
+Dialogue: 0,0:06:40.48,0:06:41.88,Default,,0,0,0,,YOU CAN'T FIND IT.
+Dialogue: 0,0:06:41.91,0:06:43.24,Default,,0,0,0,,IF YOU'RE DEAD, SHAKE IT TILL
+Dialogue: 0,0:06:43.28,0:06:44.88,Default,,0,0,0,,YOU LOSE YOUR HEAD.
+Dialogue: 0,0:06:44.91,0:06:48.11,Default,,0,0,0,,THAT'S WHAT I'M TALKING ABOUT.
+Dialogue: 0,0:06:48.15,0:06:49.25,Default,,0,0,0,,>> HELP!
+Dialogue: 0,0:06:49.28,0:06:51.98,Default,,0,0,0,,OH, WON'T SOMEBODY HELP?
+Dialogue: 0,0:06:52.01,0:06:54.88,Default,,0,0,0,,[SIREN]
+Dialogue: 0,0:06:54.91,0:06:56.34,Default,,0,0,0,,>> BLOB COP, PROTECTING THE
+Dialogue: 0,0:06:56.38,0:06:58.08,Default,,0,0,0,,STREETS THE ONLY WAY HE KNOWS
+Dialogue: 0,0:06:58.11,0:07:01.51,Default,,0,0,0,,HOW--BY SWALLOWING CRIMINALS.
+Dialogue: 0,0:07:01.55,0:07:03.25,Default,,0,0,0,,>> YOU HAVE THE RIGHT TO REMAIN
+Dialogue: 0,0:07:03.28,0:07:06.01,Default,,0,0,0,,TRAPPED INSIDE MY BODY.
+Dialogue: 0,0:07:06.05,0:07:08.02,Default,,0,0,0,,>> ROWR ROWR ROWR ROWR ROWR.
+Dialogue: 0,0:07:08.05,0:07:09.65,Default,,0,0,0,,>> RAAR RAAR.
+Dialogue: 0,0:07:09.68,0:07:10.85,Default,,0,0,0,,>> RAAR.
+Dialogue: 0,0:07:10.88,0:07:12.85,Default,,0,0,0,,>> TODAY ON "AS THE FULL MOON
+Dialogue: 0,0:07:12.88,0:07:14.35,Default,,0,0,0,,TURNS..."
+Dialogue: 0,0:07:14.38,0:07:16.58,Default,,0,0,0,,>> RAAR RAAR RAAR.
+Dialogue: 0,0:07:16.61,0:07:18.84,Default,,0,0,0,,>> COMING UP THIS WEEK ON "THE
+Dialogue: 0,0:07:18.88,0:07:21.55,Default,,0,0,0,,WONDERFUL WORLD OF MAGIC," WE
+Dialogue: 0,0:07:21.58,0:07:23.21,Default,,0,0,0,,WILL EXPLORE THE MYSTERIES OF
+Dialogue: 0,0:07:23.25,0:07:27.92,Default,,0,0,0,,THE FUR-BELLIED AQUANOD AND
+Dialogue: 0,0:07:27.95,0:07:29.42,Default,,0,0,0,,WITNESS THE FEROCIOUS
+Dialogue: 0,0:07:29.45,0:07:31.65,Default,,0,0,0,,TREE-DWELLING MUTNUKS BATTLE FOR
+Dialogue: 0,0:07:31.68,0:07:32.88,Default,,0,0,0,,DOMINANCE...
+Dialogue: 0,0:07:32.91,0:07:35.51,Default,,0,0,0,,>> [CROAK]
+Dialogue: 0,0:07:35.55,0:07:38.65,Default,,0,0,0,,>> [CROAK]
+Dialogue: 0,0:07:38.68,0:07:40.01,Default,,0,0,0,,>> AND WATCH IN FASCINATION THE
+Dialogue: 0,0:07:40.05,0:07:41.88,Default,,0,0,0,,MATING DANCE OF THE LONG-LEGGED
+Dialogue: 0,0:07:41.91,0:07:43.34,Default,,0,0,0,,DOCNOL.
+Dialogue: 0,0:07:43.38,0:07:45.33,Default,,0,0,0,,>> [CHIRPING]
+Dialogue: 0,0:07:51.11,0:07:52.78,Default,,0,0,0,,>> COME JOIN US FOR ALL THE
+Dialogue: 0,0:07:52.81,0:07:55.28,Default,,0,0,0,,MAGIC, THE DRAMA, THE WONDER.
+Dialogue: 0,0:07:55.31,0:07:57.41,Default,,0,0,0,,EXPERIENCE THE DRAMATIC MAGIC OF
+Dialogue: 0,0:07:57.45,0:08:00.42,Default,,0,0,0,,WONDER, THE WONDERFUL DRAMA OF
+Dialogue: 0,0:08:00.45,0:08:02.95,Default,,0,0,0,,MAGIC.
+Dialogue: 0,0:08:02.98,0:08:04.45,Default,,0,0,0,,>> MY WHOLE LIFE HAS LED UP TO
+Dialogue: 0,0:08:04.48,0:08:06.05,Default,,0,0,0,,THIS MOMENT.
+Dialogue: 0,0:08:06.08,0:08:07.81,Default,,0,0,0,,>> WHAT, WATCHING MONSTER TV?
+Dialogue: 0,0:08:07.85,0:08:09.88,Default,,0,0,0,,>> YES. I WILL BE RIGHT HERE FOR
+Dialogue: 0,0:08:09.91,0:08:11.11,Default,,0,0,0,,THE NEXT YEAR.
+Dialogue: 0,0:08:11.15,0:08:13.55,Default,,0,0,0,,JUST SLIDE MY FOOD UNDER THE
+Dialogue: 0,0:08:13.58,0:08:14.58,Default,,0,0,0,,DOOR.
+Dialogue: 0,0:08:14.61,0:08:15.54,Default,,0,0,0,,>> RAY RAY, YOU CAN'T--
+Dialogue: 0,0:08:15.58,0:08:17.05,Default,,0,0,0,,>> BA BA BA BA BA.
+Dialogue: 0,0:08:17.08,0:08:18.51,Default,,0,0,0,,THE TV IS ON.
+Dialogue: 0,0:08:18.55,0:08:20.78,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:08:20.81,0:08:24.18,Default,,0,0,0,,>> OHH...
+Dialogue: 0,0:08:24.21,0:08:28.41,Default,,0,0,0,,[CAR ALARM BEEPING]
+Dialogue: 0,0:08:28.45,0:08:30.62,Default,,0,0,0,,>> JUNE, THERE'S THIS THING.
+Dialogue: 0,0:08:30.65,0:08:31.78,Default,,0,0,0,,IT GOT MAD AND CHASED ME HERE
+Dialogue: 0,0:08:31.81,0:08:32.94,Default,,0,0,0,,AND CORNERED ME.
+Dialogue: 0,0:08:32.98,0:08:34.01,Default,,0,0,0,,IT--IT--
+Dialogue: 0,0:08:34.05,0:08:34.98,Default,,0,0,0,,>> ALL RIGHT. ALL RIGHT.
+Dialogue: 0,0:08:35.01,0:08:35.98,Default,,0,0,0,,CALM DOWN AND EXPLAIN--
+Dialogue: 0,0:08:36.01,0:08:37.04,Default,,0,0,0,,>> THERE IT IS!
+Dialogue: 0,0:08:37.08,0:08:39.03,Default,,0,0,0,,>> [GROWLING]
+Dialogue: 0,0:08:47.21,0:08:49.38,Default,,0,0,0,,>> AH. YOU ALL RIGHT?
+Dialogue: 0,0:08:49.41,0:08:52.48,Default,,0,0,0,,>> YES. "THANKS, JUNIPER LEE.
+Dialogue: 0,0:08:52.52,0:08:54.59,Default,,0,0,0,,I NEVER THOUGHT I'D GET OUT OF
+Dialogue: 0,0:08:54.61,0:08:58.14,Default,,0,0,0,,THERE IN ONE PISCES--UH, PIECE.
+Dialogue: 0,0:08:58.18,0:09:01.15,Default,,0,0,0,,GET OUT IN ONE PIECE." YEAH.
+Dialogue: 0,0:09:01.18,0:09:04.71,Default,,0,0,0,,>> UH, OK. UH, SURE.
+Dialogue: 0,0:09:04.75,0:09:08.20,Default,,0,0,0,,UH, YOU BE CAREFUL, OK?
+Dialogue: 0,0:09:11.95,0:09:14.85,Default,,0,0,0,,>> DID YOU GET IT?
+Dialogue: 0,0:09:14.88,0:09:16.95,Default,,0,0,0,,HA HA! SMASHING.
+Dialogue: 0,0:09:16.98,0:09:18.35,Default,,0,0,0,,MY FRIENDS, COHORTS, FELLOW
+Dialogue: 0,0:09:18.38,0:09:21.08,Default,,0,0,0,,CRAFTSMEN OF THE ARTS, I THINK
+Dialogue: 0,0:09:21.11,0:09:22.58,Default,,0,0,0,,WE HAVE GOT OURSELVES A HIT
+Dialogue: 0,0:09:22.61,0:09:24.41,Default,,0,0,0,,TELEVISION PROGRAM.
+Dialogue: 0,0:09:24.45,0:09:25.45,Default,,0,0,0,,>> YOU'RE THINKING ABOUT THE
+Dialogue: 0,0:09:25.48,0:09:26.98,Default,,0,0,0,,MONKEY PRESIDENT THING AGAIN,
+Dialogue: 0,0:09:27.01,0:09:28.24,Default,,0,0,0,,AREN'T YOU?
+Dialogue: 0,0:09:28.28,0:09:29.31,Default,,0,0,0,,>> YES, I WAS.
+Dialogue: 0,0:09:29.35,0:09:31.12,Default,,0,0,0,,IT WOULD JUST BE SO MARVELOUS,
+Dialogue: 0,0:09:31.15,0:09:32.32,Default,,0,0,0,,BUT THIS THING WITH JUNIPER WILL
+Dialogue: 0,0:09:32.35,0:09:34.25,Default,,0,0,0,,BE VERY NICE, AS WELL.
+Dialogue: 0,0:09:34.28,0:09:35.18,Default,,0,0,0,,>> YOU'RE AN IDIOT.
+Dialogue: 0,0:09:35.21,0:09:36.08,Default,,0,0,0,,>> YES, YES.
+Dialogue: 0,0:09:36.11,0:09:39.26,Default,,0,0,0,,VERY GOOD, VERY GOOD.
+Dialogue: 0,0:09:42.52,0:09:43.87,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:09:52.05,0:09:53.40,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:10:00.11,0:10:01.46,Default,,0,0,0,,>> [ROAR]
+Dialogue: 0,0:10:10.98,0:10:13.01,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:10:13.05,0:10:14.52,Default,,0,0,0,,>> [ROAR]
+Dialogue: 0,0:10:14.55,0:10:15.60,Default,,0,0,0,,[GROWL]
+Dialogue: 0,0:10:19.71,0:10:20.71,Default,,0,0,0,,AAH!
+Dialogue: 0,0:10:20.75,0:10:24.35,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:10:24.38,0:10:26.88,Default,,0,0,0,,>> OHH, MAN, I'M BEAT.
+Dialogue: 0,0:10:26.91,0:10:28.54,Default,,0,0,0,,THINGS HAVE BEEN CRAZY LATELY.
+Dialogue: 0,0:10:28.58,0:10:29.88,Default,,0,0,0,,>> AYE. THE MONSTER ACTIVITY IN
+Dialogue: 0,0:10:29.91,0:10:31.61,Default,,0,0,0,,ORCHID BAY IS OFF THE CHARTS.
+Dialogue: 0,0:10:31.65,0:10:32.82,Default,,0,0,0,,>> YOU HAVE CHARTS?
+Dialogue: 0,0:10:32.85,0:10:33.92,Default,,0,0,0,,>> NO. IT'S JUST A FIGURE OF
+Dialogue: 0,0:10:33.95,0:10:35.88,Default,,0,0,0,,SPEECH.
+Dialogue: 0,0:10:35.91,0:10:38.08,Default,,0,0,0,,YES. I HAVE A FEW CHARTS.
+Dialogue: 0,0:10:38.11,0:10:40.11,Default,,0,0,0,,>> TRY THE NEW MONSTER MUSHER.
+Dialogue: 0,0:10:40.15,0:10:41.55,Default,,0,0,0,,IT SQUASHES. IT SQUISHES.
+Dialogue: 0,0:10:41.58,0:10:44.41,Default,,0,0,0,,IT PUREES FOR JUST $19.95.
+Dialogue: 0,0:10:44.45,0:10:46.72,Default,,0,0,0,,JUNE, HOLY MACKEREL, YOU ARE NOT
+Dialogue: 0,0:10:46.75,0:10:47.78,Default,,0,0,0,,GONNA BELIEVE THIS.
+Dialogue: 0,0:10:47.81,0:10:49.08,Default,,0,0,0,,I JUST FINISHED WATCHING THIS
+Dialogue: 0,0:10:49.11,0:10:50.74,Default,,0,0,0,,INFOMERCIAL FOR DEMON SLIME.
+Dialogue: 0,0:10:50.78,0:10:52.15,Default,,0,0,0,,IT WAS A REALLY, REALLY GOOD
+Dialogue: 0,0:10:52.18,0:10:53.05,Default,,0,0,0,,OFFER.
+Dialogue: 0,0:10:53.08,0:10:54.11,Default,,0,0,0,,YOU COULD GET 12 GALLONS OF
+Dialogue: 0,0:10:54.15,0:10:57.05,Default,,0,0,0,,SLIME FOR $29.95, AND THEY THROW
+Dialogue: 0,0:10:57.08,0:10:58.78,Default,,0,0,0,,IN A QUART OF TROLL MUCUS, WHICH
+Dialogue: 0,0:10:58.81,0:10:59.88,Default,,0,0,0,,IS REALLY COOL--YOU CAN NEVER
+Dialogue: 0,0:10:59.91,0:11:01.08,Default,,0,0,0,,HAVE ENOUGH TROLL MUCUS--
+Dialogue: 0,0:11:01.11,0:11:01.91,Default,,0,0,0,,AND THEN--
+Dialogue: 0,0:11:01.95,0:11:02.95,Default,,0,0,0,,>> RAY RAY, YOU'RE STILL
+Dialogue: 0,0:11:02.98,0:11:04.31,Default,,0,0,0,,WATCHING MONSTER TV?
+Dialogue: 0,0:11:04.35,0:11:05.18,Default,,0,0,0,,>> YEAH, YEAH, YEAH.
+Dialogue: 0,0:11:05.21,0:11:06.11,Default,,0,0,0,,I GOT DIZZY ABOUT 6 HOURS AGO,
+Dialogue: 0,0:11:06.15,0:11:07.95,Default,,0,0,0,,BUT I PUSHED ON THROUGH, BUT
+Dialogue: 0,0:11:07.98,0:11:09.25,Default,,0,0,0,,LISTEN, LISTEN, LISTEN, LISTEN,
+Dialogue: 0,0:11:09.28,0:11:10.61,Default,,0,0,0,,LISTEN, LISTEN, LISTEN.
+Dialogue: 0,0:11:10.65,0:11:12.32,Default,,0,0,0,,I SAW THIS COMMERCIAL FOR A NEW
+Dialogue: 0,0:11:12.35,0:11:14.98,Default,,0,0,0,,SHOW, AND YOU WILL NEVER GUESS
+Dialogue: 0,0:11:15.01,0:11:16.11,Default,,0,0,0,,WHO'S STAR IN IT.
+Dialogue: 0,0:11:16.15,0:11:17.12,Default,,0,0,0,,>> YOU'VE BEEN IN THIS ROOM THE
+Dialogue: 0,0:11:17.15,0:11:18.22,Default,,0,0,0,,WHOLE TIME?
+Dialogue: 0,0:11:18.25,0:11:19.65,Default,,0,0,0,,HAVE YOU EATEN, TAKEN A SHOWER,
+Dialogue: 0,0:11:19.68,0:11:22.48,Default,,0,0,0,,OR EVEN GONE TO THE BATHROOM?
+Dialogue: 0,0:11:22.52,0:11:26.82,Default,,0,0,0,,>> UH...BE RIGHT BACK.
+Dialogue: 0,0:11:26.85,0:11:28.88,Default,,0,0,0,,>> HEY, GORILLA BREATH, ENOUGH
+Dialogue: 0,0:11:28.91,0:11:31.46,Default,,0,0,0,,MONKEYING AROUND.
+Dialogue: 0,0:11:50.48,0:11:51.45,Default,,0,0,0,,>> "BATTLES AND BRAWLS
+Dialogue: 0,0:11:51.48,0:11:52.85,Default,,0,0,0,,OF JUNIPER LEE."
+Dialogue: 0,0:11:52.88,0:11:54.35,Default,,0,0,0,,KICKING BUTT THE ONLY WAY
+Dialogue: 0,0:11:54.38,0:11:58.55,Default,,0,0,0,,SHE KNOWS HOW--WITH HER FEET.
+Dialogue: 0,0:11:58.58,0:12:00.05,Default,,0,0,0,,>> OHH, THEY USED MY YEARBOOK
+Dialogue: 0,0:12:00.08,0:12:01.95,Default,,0,0,0,,PICTURE FROM LAST YEAR WITH THE
+Dialogue: 0,0:12:01.98,0:12:03.35,Default,,0,0,0,,BAD PERM.
+Dialogue: 0,0:12:03.38,0:12:04.71,Default,,0,0,0,,>> OOH, AND WHERE AM IN ALL
+Dialogue: 0,0:12:04.75,0:12:05.65,Default,,0,0,0,,THIS?
+Dialogue: 0,0:12:05.68,0:12:06.78,Default,,0,0,0,,THEY COMPLETELY CUT ME OUT OF
+Dialogue: 0,0:12:06.81,0:12:07.91,Default,,0,0,0,,THE SHOW.
+Dialogue: 0,0:12:07.95,0:12:09.58,Default,,0,0,0,,MAYBE IF I HAD THE FLASHY SUPER
+Dialogue: 0,0:12:09.61,0:12:11.18,Default,,0,0,0,,POWERS AND FLOUNCED ABOUT IN A
+Dialogue: 0,0:12:11.21,0:12:12.54,Default,,0,0,0,,LITTLE T-SHIRT--
+Dialogue: 0,0:12:12.58,0:12:14.52,Default,,0,0,0,,>> I DON'T FLOUNCE.
+Dialogue: 0,0:12:14.55,0:12:16.15,Default,,0,0,0,,>> YOU FLOUNCE PLENTY, MISSY.
+Dialogue: 0,0:12:16.18,0:12:17.61,Default,,0,0,0,,DON'T ACT LIKE YOU DON'T.
+Dialogue: 0,0:12:17.65,0:12:18.65,Default,,0,0,0,,>> OH, YEAH.
+Dialogue: 0,0:12:18.68,0:12:20.88,Default,,0,0,0,,WELL, I GUESS IT'S NOT SO BAD.
+Dialogue: 0,0:12:20.91,0:12:22.14,Default,,0,0,0,,NOBODY WATCHED THEIR FIRST SHOW,
+Dialogue: 0,0:12:22.18,0:12:23.18,Default,,0,0,0,,AND I BET NO ONE IS GONNA TUNE
+Dialogue: 0,0:12:23.21,0:12:24.54,Default,,0,0,0,,IN TO THIS ONE, EITHER.
+Dialogue: 0,0:12:24.58,0:12:28.41,Default,,0,0,0,,[CROWD CHANTING "JUNE"]
+Dialogue: 0,0:12:28.45,0:12:32.98,Default,,0,0,0,,>> OH, BOY.
+Dialogue: 0,0:12:33.01,0:12:34.78,Default,,0,0,0,,>> WE'VE KNOWN HER FOR YEARS.
+Dialogue: 0,0:12:34.81,0:12:36.38,Default,,0,0,0,,>> OH, SHE'S A GOOD KID.
+Dialogue: 0,0:12:36.41,0:12:38.48,Default,,0,0,0,,SHE ALWAYS FIGHTS FAIR, AND SHE
+Dialogue: 0,0:12:38.52,0:12:40.19,Default,,0,0,0,,SMELLS GREAT.
+Dialogue: 0,0:12:40.21,0:12:41.91,Default,,0,0,0,,>> OH, YEAH. THE SMELL.
+Dialogue: 0,0:12:41.95,0:12:44.02,Default,,0,0,0,,HA HA! JUST DYNAMITE.
+Dialogue: 0,0:12:44.05,0:12:45.88,Default,,0,0,0,,>> WHAT ARE YOU GUYS DOING HERE?
+Dialogue: 0,0:12:45.91,0:12:47.38,Default,,0,0,0,,>> WE WAS JUST HOPING TO CATCH A
+Dialogue: 0,0:12:47.41,0:12:48.51,Default,,0,0,0,,LOOK AT YOU.
+Dialogue: 0,0:12:48.55,0:12:50.35,Default,,0,0,0,,YOU'RE A SUPERSTAR.
+Dialogue: 0,0:12:50.38,0:12:51.88,Default,,0,0,0,,>> BUT YOU KNOW ME.
+Dialogue: 0,0:12:51.91,0:12:53.31,Default,,0,0,0,,I SEE YOU ALL THE TIME.
+Dialogue: 0,0:12:53.35,0:12:55.22,Default,,0,0,0,,>> YEAH, BUT THAT WAS BEFORE,
+Dialogue: 0,0:12:55.25,0:12:56.42,Default,,0,0,0,,WHEN, YOU KNOW, YOU WERE JUST A
+Dialogue: 0,0:12:56.45,0:12:59.02,Default,,0,0,0,,REGULAR TE XUAN ZE, JUST THE TOP
+Dialogue: 0,0:12:59.05,0:13:00.62,Default,,0,0,0,,COP, THE KEEPER OF THE PEACE.
+Dialogue: 0,0:13:00.65,0:13:03.42,Default,,0,0,0,,NOW YOU'RE ON TELEVISION.
+Dialogue: 0,0:13:03.45,0:13:05.95,Default,,0,0,0,,>> I THOUGHT SHE'D BE TALLER.
+Dialogue: 0,0:13:05.98,0:13:06.91,Default,,0,0,0,,>> JUNE, COULD YOU LOAN ME 30
+Dialogue: 0,0:13:06.95,0:13:07.88,Default,,0,0,0,,BUCKS?
+Dialogue: 0,0:13:07.91,0:13:08.88,Default,,0,0,0,,THERE'S A DEAL ON GOBLIN JELLY
+Dialogue: 0,0:13:08.91,0:13:10.34,Default,,0,0,0,,THAT WE REALLY SHOULDN'T PASS
+Dialogue: 0,0:13:10.38,0:13:11.28,Default,,0,0,0,,UP.
+Dialogue: 0,0:13:11.31,0:13:13.24,Default,,0,0,0,,>> LOOK! IT'S RAY RAY!
+Dialogue: 0,0:13:13.28,0:13:16.78,Default,,0,0,0,,>> OH! RAY RAY!
+Dialogue: 0,0:13:16.81,0:13:20.24,Default,,0,0,0,,>> WHOA HO HA HA HA HO, DUDE!
+Dialogue: 0,0:13:20.28,0:13:22.41,Default,,0,0,0,,CHECK OUT ALL THE FANS.
+Dialogue: 0,0:13:22.45,0:13:25.92,Default,,0,0,0,,'SUP, BEAUTIFUL PEOPLE? 'SUP?
+Dialogue: 0,0:13:25.95,0:13:27.82,Default,,0,0,0,,WHO WANTS SOME LOVE FROM THE RAY
+Dialogue: 0,0:13:27.85,0:13:29.88,Default,,0,0,0,,RAY?
+Dialogue: 0,0:13:29.91,0:13:31.48,Default,,0,0,0,,YEAH. I WON'T LIE TO YOU.
+Dialogue: 0,0:13:31.52,0:13:32.52,Default,,0,0,0,,IT'S HARD WORK FIGHTING THE
+Dialogue: 0,0:13:32.55,0:13:34.05,Default,,0,0,0,,EVIL, BUT IT'S WORTH IT WHEN I
+Dialogue: 0,0:13:34.08,0:13:35.98,Default,,0,0,0,,GET TO MEET YOU FOLKS, THE
+Dialogue: 0,0:13:36.01,0:13:37.51,Default,,0,0,0,,LITTLE PEOPLE.
+Dialogue: 0,0:13:37.55,0:13:39.45,Default,,0,0,0,,NOW, IS THAT ARNOC THE DESTROYER
+Dialogue: 0,0:13:39.48,0:13:41.35,Default,,0,0,0,,WITH ONE "N" OR TWO?
+Dialogue: 0,0:13:41.38,0:13:42.88,Default,,0,0,0,,>> OH, RAY RAY!
+Dialogue: 0,0:13:42.91,0:13:44.78,Default,,0,0,0,,>> MIND IF I JOIN THE PARTY?
+Dialogue: 0,0:13:44.81,0:13:48.78,Default,,0,0,0,,[CRICKETS CHIRP]
+Dialogue: 0,0:13:48.81,0:13:50.04,Default,,0,0,0,,YOU'RE ALL UNGRATEFUL BUCKETS OF
+Dialogue: 0,0:13:50.08,0:13:53.05,Default,,0,0,0,,DEMONIC CHUM.
+Dialogue: 0,0:13:53.08,0:13:54.71,Default,,0,0,0,,>> OK. I GUESS THIS ISN'T GONNA
+Dialogue: 0,0:13:54.75,0:13:55.92,Default,,0,0,0,,FLY.
+Dialogue: 0,0:13:55.95,0:13:57.02,Default,,0,0,0,,>> I SHOULD SAY NOT.
+Dialogue: 0,0:13:57.05,0:13:58.12,Default,,0,0,0,,THE TE XUAN ZE MAY GAIN
+Dialogue: 0,0:13:58.15,0:13:59.88,Default,,0,0,0,,NOTORIETY, BUT IT SHOULD BE FOR
+Dialogue: 0,0:13:59.91,0:14:01.68,Default,,0,0,0,,HER ACCOMPLISHMENTS, NOT FOR
+Dialogue: 0,0:14:01.71,0:14:03.28,Default,,0,0,0,,HOPPING ABOUT LIKE A TRAINED
+Dialogue: 0,0:14:03.31,0:14:04.88,Default,,0,0,0,,MONKEY ON THE TELLY.
+Dialogue: 0,0:14:04.91,0:14:05.94,Default,,0,0,0,,>> JEALOUS MUCH?
+Dialogue: 0,0:14:05.98,0:14:08.48,Default,,0,0,0,,>> GET SERIOUS, BUT I AM VERY
+Dialogue: 0,0:14:08.52,0:14:09.45,Default,,0,0,0,,CUTE.
+Dialogue: 0,0:14:09.48,0:14:11.48,Default,,0,0,0,,THE LADIES WOULD LOVE ME.
+Dialogue: 0,0:14:11.52,0:14:13.25,Default,,0,0,0,,>> LOOK. WHEN I ASKED YOU TO
+Dialogue: 0,0:14:13.28,0:14:14.85,Default,,0,0,0,,STOP DOING YOUR TV SHOW, I
+Dialogue: 0,0:14:14.88,0:14:16.25,Default,,0,0,0,,DIDN'T SAY YOU COULD START DOING
+Dialogue: 0,0:14:16.28,0:14:18.45,Default,,0,0,0,,ONE ABOUT ME, AND YOU CAN'T
+Dialogue: 0,0:14:18.48,0:14:20.08,Default,,0,0,0,,AGITATE MONSTERS JUST SO I HAVE
+Dialogue: 0,0:14:20.11,0:14:21.04,Default,,0,0,0,,TO GO FIGHT THEM.
+Dialogue: 0,0:14:21.08,0:14:22.05,Default,,0,0,0,,I BARELY HAVE TIME TO DEAL WITH
+Dialogue: 0,0:14:22.08,0:14:23.88,Default,,0,0,0,,REAL IMBALANCES IN MAGIC WITHOUT
+Dialogue: 0,0:14:23.91,0:14:25.78,Default,,0,0,0,,YOU TWO DORKOS MAKING MORE.
+Dialogue: 0,0:14:25.81,0:14:26.78,Default,,0,0,0,,>> HERE, HERE.
+Dialogue: 0,0:14:26.81,0:14:27.91,Default,,0,0,0,,IT'S WILDLY INAPPROPRIATE AND
+Dialogue: 0,0:14:27.95,0:14:28.88,Default,,0,0,0,,DANGEROUS.
+Dialogue: 0,0:14:28.91,0:14:30.04,Default,,0,0,0,,>> YEAH. LOOK, BABE.
+Dialogue: 0,0:14:30.08,0:14:31.15,Default,,0,0,0,,I'M A LITTLE TIED UP AT THE
+Dialogue: 0,0:14:31.18,0:14:32.58,Default,,0,0,0,,MOMENT, BUT LET ME CHECK.
+Dialogue: 0,0:14:32.61,0:14:33.84,Default,,0,0,0,,>> KIDS, HOW LONG IS THIS GONNA
+Dialogue: 0,0:14:33.88,0:14:34.75,Default,,0,0,0,,TAKE?
+Dialogue: 0,0:14:34.78,0:14:35.81,Default,,0,0,0,,I'M TRYING TO SQUEEZE IN A RADIO
+Dialogue: 0,0:14:35.85,0:14:38.48,Default,,0,0,0,,INTERVIEW AT 4:00.
+Dialogue: 0,0:14:38.52,0:14:40.69,Default,,0,0,0,,>> UH, DARLINGS, HOW CAN YOU NOT
+Dialogue: 0,0:14:40.71,0:14:41.94,Default,,0,0,0,,LOVE THE PROGRAM?
+Dialogue: 0,0:14:41.98,0:14:43.78,Default,,0,0,0,,IT'S THE MOST ENORMOUS HIT THE
+Dialogue: 0,0:14:43.81,0:14:44.98,Default,,0,0,0,,NETWORK HAS EVER HAD.
+Dialogue: 0,0:14:45.01,0:14:46.51,Default,,0,0,0,,I MEAN, JUST LOOK AT THIS OFFICE
+Dialogue: 0,0:14:46.55,0:14:47.75,Default,,0,0,0,,THEY GAVE ME.
+Dialogue: 0,0:14:47.78,0:14:49.81,Default,,0,0,0,,>> AND PARKING SPACES,
+Dialogue: 0,0:14:49.85,0:14:51.25,Default,,0,0,0,,SECRETARIES.
+Dialogue: 0,0:14:51.28,0:14:52.71,Default,,0,0,0,,THEY STOPPED SPITTING AT US WHEN
+Dialogue: 0,0:14:52.75,0:14:55.02,Default,,0,0,0,,WE ENTER THE BUILDING...
+Dialogue: 0,0:14:55.05,0:14:56.48,Default,,0,0,0,,LIKE, MOST OF THEM.
+Dialogue: 0,0:14:56.52,0:14:57.65,Default,,0,0,0,,>> HOW ABOUT T-SHIRTS?
+Dialogue: 0,0:14:57.68,0:14:59.81,Default,,0,0,0,,YOU GUYS WANT T-SHIRTS?
+Dialogue: 0,0:14:59.85,0:15:00.95,Default,,0,0,0,,>> I'LL TAKE A SMALL.
+Dialogue: 0,0:15:00.98,0:15:01.98,Default,,0,0,0,,>> THEY ONLY COME IN TRIPLE
+Dialogue: 0,0:15:02.01,0:15:02.94,Default,,0,0,0,,EXTRA LARGE.
+Dialogue: 0,0:15:02.98,0:15:04.08,Default,,0,0,0,,MONSTERS ARE KIND OF BIG, YOU
+Dialogue: 0,0:15:04.11,0:15:05.08,Default,,0,0,0,,KNOW?
+Dialogue: 0,0:15:05.11,0:15:06.04,Default,,0,0,0,,>> LOOK, LOOK.
+Dialogue: 0,0:15:06.08,0:15:07.08,Default,,0,0,0,,I'M SORRY, BUT THIS IS NOT
+Dialogue: 0,0:15:07.11,0:15:07.98,Default,,0,0,0,,HAPPENING.
+Dialogue: 0,0:15:08.01,0:15:08.81,Default,,0,0,0,,THE SHOW IS OVER.
+Dialogue: 0,0:15:08.85,0:15:10.42,Default,,0,0,0,,>> OH, COME ON. PLEASE?
+Dialogue: 0,0:15:10.45,0:15:11.68,Default,,0,0,0,,I ACTUALLY GOT MY MOTHER TO
+Dialogue: 0,0:15:11.71,0:15:12.84,Default,,0,0,0,,WATCH THE SHOW.
+Dialogue: 0,0:15:12.88,0:15:14.55,Default,,0,0,0,,SHE'S FINALLY STOPPED ASKING ME
+Dialogue: 0,0:15:14.58,0:15:15.95,Default,,0,0,0,,TO GO BACK TO DENTAL SCHOOL.
+Dialogue: 0,0:15:15.98,0:15:18.01,Default,,0,0,0,,PLEASE!
+Dialogue: 0,0:15:18.05,0:15:19.68,Default,,0,0,0,,>> NO. YOU'RE GOING TO HAVE TO
+Dialogue: 0,0:15:19.71,0:15:20.94,Default,,0,0,0,,TAKE IT OFF THE AIR.
+Dialogue: 0,0:15:20.98,0:15:21.95,Default,,0,0,0,,>> HA HA!
+Dialogue: 0,0:15:21.98,0:15:23.51,Default,,0,0,0,,>> WELL, YOU SEE, MY DEAR,
+Dialogue: 0,0:15:23.55,0:15:26.05,Default,,0,0,0,,THAT'S A BIT OF A STICKY WICKET.
+Dialogue: 0,0:15:26.08,0:15:27.48,Default,,0,0,0,,WE'VE ALREADY SCHEDULED THIS
+Dialogue: 0,0:15:27.52,0:15:30.09,Default,,0,0,0,,HUGE--I MEAN, MASSIVE--JUNIPER
+Dialogue: 0,0:15:30.11,0:15:31.24,Default,,0,0,0,,LEE SPECIAL.
+Dialogue: 0,0:15:31.28,0:15:32.65,Default,,0,0,0,,IT'S GOING TO BE BROADCAST TO
+Dialogue: 0,0:15:32.68,0:15:34.55,Default,,0,0,0,,OVER A BILLION MAGICAL
+Dialogue: 0,0:15:34.58,0:15:36.25,Default,,0,0,0,,HOUSEHOLDS.
+Dialogue: 0,0:15:36.28,0:15:37.08,Default,,0,0,0,,>> AND I HATE TO BREAK IT TO
+Dialogue: 0,0:15:37.11,0:15:38.94,Default,,0,0,0,,YOU, BUT I'M NOT DOING IT.
+Dialogue: 0,0:15:38.98,0:15:40.75,Default,,0,0,0,,>> AH. WELL, THEREIN LIES THE
+Dialogue: 0,0:15:40.78,0:15:42.41,Default,,0,0,0,,PRICKLY PEAR, MY DEAR.
+Dialogue: 0,0:15:42.45,0:15:44.92,Default,,0,0,0,,I'M NOT ASKING YOUR PERMISSION.
+Dialogue: 0,0:15:44.95,0:15:48.55,Default,,0,0,0,,[BEEP]
+Dialogue: 0,0:15:48.58,0:15:53.58,Default,,0,0,0,,[BEEP]
+Dialogue: 0,0:15:53.61,0:15:55.24,Default,,0,0,0,,>> WELCOME, EVERYONE.
+Dialogue: 0,0:15:55.28,0:15:57.35,Default,,0,0,0,,WELCOME TO "THE JUNIPER LEE
+Dialogue: 0,0:15:57.38,0:16:01.78,Default,,0,0,0,,ALL-STAR BATTLE ROYALE SPECIAL."
+Dialogue: 0,0:16:01.81,0:16:04.44,Default,,0,0,0,,>> BATTLE ROYALE?
+Dialogue: 0,0:16:04.48,0:16:05.98,Default,,0,0,0,,WHAT IS THIS?
+Dialogue: 0,0:16:06.01,0:16:07.31,Default,,0,0,0,,WHAT ARE YOU GUYS DOING?
+Dialogue: 0,0:16:07.35,0:16:09.08,Default,,0,0,0,,>> I'M REALLY SORRY, JUNIPER,
+Dialogue: 0,0:16:09.11,0:16:11.04,Default,,0,0,0,,HONESTLY, TRULY SORRY.
+Dialogue: 0,0:16:11.08,0:16:12.88,Default,,0,0,0,,WE ARRANGED THIS ENTIRE
+Dialogue: 0,0:16:12.91,0:16:15.08,Default,,0,0,0,,SPECTACLE, AND YOU ARE THE STAR
+Dialogue: 0,0:16:15.11,0:16:16.48,Default,,0,0,0,,OF THE SHOW.
+Dialogue: 0,0:16:16.52,0:16:17.75,Default,,0,0,0,,WE CAN'T JUST LET OUR AUDIENCE
+Dialogue: 0,0:16:17.78,0:16:19.08,Default,,0,0,0,,DOWN.
+Dialogue: 0,0:16:19.11,0:16:20.28,Default,,0,0,0,,>> AND I JUST GOT A BOAT.
+Dialogue: 0,0:16:20.31,0:16:21.41,Default,,0,0,0,,THAT THING IS NOT GONNA PAY FOR
+Dialogue: 0,0:16:21.45,0:16:22.82,Default,,0,0,0,,ITSELF.
+Dialogue: 0,0:16:22.85,0:16:24.68,Default,,0,0,0,,>> PLUS--I WON'T LIE TO YOU--THE
+Dialogue: 0,0:16:24.71,0:16:26.24,Default,,0,0,0,,POWER HAS COMPLETELY GONE TO MY
+Dialogue: 0,0:16:26.28,0:16:27.21,Default,,0,0,0,,HEAD.
+Dialogue: 0,0:16:27.25,0:16:28.68,Default,,0,0,0,,OOH, IT'S QUITE BRACING.
+Dialogue: 0,0:16:28.71,0:16:29.74,Default,,0,0,0,,>> HEY, HEY, HEY, IF YOU
+Dialogue: 0,0:16:29.78,0:16:30.78,Default,,0,0,0,,BUTT-HEADS THINK I'M GONNA
+Dialogue: 0,0:16:30.81,0:16:32.08,Default,,0,0,0,,PERFORM FOR YOU, YOU'RE STUPIDER
+Dialogue: 0,0:16:32.11,0:16:33.91,Default,,0,0,0,,THAN YOU LOOK, IF THAT'S EVEN
+Dialogue: 0,0:16:33.95,0:16:34.85,Default,,0,0,0,,POSSIBLE.
+Dialogue: 0,0:16:34.88,0:16:37.01,Default,,0,0,0,,>> WELL, SOMEBODY IS IN A MOOD.
+Dialogue: 0,0:16:37.05,0:16:38.18,Default,,0,0,0,,>> YEAH. HEY, JUNIPER, THE THING
+Dialogue: 0,0:16:38.21,0:16:40.01,Default,,0,0,0,,IS, WE AIN'T GIVING YOU A
+Dialogue: 0,0:16:40.05,0:16:44.12,Default,,0,0,0,,CHOICE.
+Dialogue: 0,0:16:44.15,0:16:45.38,Default,,0,0,0,,>> LASS, DON'T WORRY.
+Dialogue: 0,0:16:45.41,0:16:46.98,Default,,0,0,0,,WE'RE FINE, I MEAN, BESIDES
+Dialogue: 0,0:16:47.01,0:16:48.31,Default,,0,0,0,,BEING LOCKED IN A CAGE AND
+Dialogue: 0,0:16:48.35,0:16:50.05,Default,,0,0,0,,SUSPENDED ABOVE A FLAMING PIT OF
+Dialogue: 0,0:16:50.08,0:16:51.15,Default,,0,0,0,,LAVA.
+Dialogue: 0,0:16:51.18,0:16:52.75,Default,,0,0,0,,ASIDE FROM THAT, WE'RE GOOD.
+Dialogue: 0,0:16:52.78,0:16:54.58,Default,,0,0,0,,>> JUNE, YOU GOT TO GET US OUT.
+Dialogue: 0,0:16:54.61,0:16:56.28,Default,,0,0,0,,THERE'S NO CELL-PHONE RECEPTION,
+Dialogue: 0,0:16:56.31,0:16:57.34,Default,,0,0,0,,AND I HAVE A CONFERENCE CALL IN
+Dialogue: 0,0:16:57.38,0:16:59.01,Default,,0,0,0,,20 MINUTES.
+Dialogue: 0,0:16:59.05,0:17:01.12,Default,,0,0,0,,>> OH, YOU MONSTERS.
+Dialogue: 0,0:17:01.15,0:17:06.02,Default,,0,0,0,,>> DUH. SHOW TIME!
+Dialogue: 0,0:17:06.05,0:17:07.52,Default,,0,0,0,,>> RRR.
+Dialogue: 0,0:17:07.55,0:17:09.25,Default,,0,0,0,,UH! UH! UH! UH! UH!
+Dialogue: 0,0:17:09.28,0:17:12.48,Default,,0,0,0,,UH! UH! UH! UH! UH!
+Dialogue: 0,0:17:12.52,0:17:15.72,Default,,0,0,0,,AAAH!
+Dialogue: 0,0:17:15.75,0:17:18.55,Default,,0,0,0,,>> SO WHAT, I FIGHT THIS GUY,
+Dialogue: 0,0:17:18.58,0:17:19.91,Default,,0,0,0,,AND THEN YOU LET US GO?
+Dialogue: 0,0:17:19.95,0:17:21.35,Default,,0,0,0,,>> YES.
+Dialogue: 0,0:17:21.38,0:17:24.88,Default,,0,0,0,,WELL, HIM THEN 187 MORE, ONE AT
+Dialogue: 0,0:17:24.91,0:17:26.31,Default,,0,0,0,,A TIME.
+Dialogue: 0,0:17:26.35,0:17:28.25,Default,,0,0,0,,BATTLE ROYALE, DEAR.
+Dialogue: 0,0:17:28.28,0:17:30.25,Default,,0,0,0,,>> ACTUALLY, 186.
+Dialogue: 0,0:17:30.28,0:17:31.48,Default,,0,0,0,,THE GAVORAC BEAST CALLED IN
+Dialogue: 0,0:17:31.52,0:17:32.99,Default,,0,0,0,,SICK.
+Dialogue: 0,0:17:33.01,0:17:34.34,Default,,0,0,0,,>> OH, POO. HE WAS OUR CLOSER.
+Dialogue: 0,0:17:34.38,0:17:36.45,Default,,0,0,0,,WELL, WE'LL HAVE TO SALLY FORTH.
+Dialogue: 0,0:17:36.48,0:17:39.21,Default,,0,0,0,,LET THE BATTLE BEGIN!
+Dialogue: 0,0:17:39.25,0:17:40.25,Default,,0,0,0,,[BELL RINGS]
+Dialogue: 0,0:17:40.28,0:17:41.48,Default,,0,0,0,,>> RAAH!
+Dialogue: 0,0:17:47.95,0:17:49.08,Default,,0,0,0,,>> AYE. I THINK I KNOW A WAY
+Dialogue: 0,0:17:49.11,0:17:50.24,Default,,0,0,0,,OUT.
+Dialogue: 0,0:17:50.28,0:17:51.58,Default,,0,0,0,,GIVE ME ALL YOUR CLOTHES.
+Dialogue: 0,0:17:51.61,0:17:53.31,Default,,0,0,0,,>> DUDE, THIS BETTER NOT BE SOME
+Dialogue: 0,0:17:53.35,0:17:55.52,Default,,0,0,0,,TRICK TO GET ME TO TAKE A BATH.
+Dialogue: 0,0:17:55.55,0:17:56.68,Default,,0,0,0,,[SMACK]
+Dialogue: 0,0:17:56.71,0:17:59.44,Default,,0,0,0,,>> OHH...
+Dialogue: 0,0:17:59.48,0:18:00.78,Default,,0,0,0,,>> [ROARING]
+Dialogue: 0,0:18:00.81,0:18:02.41,Default,,0,0,0,,>> HUH! UH!
+Dialogue: 0,0:18:02.45,0:18:05.98,Default,,0,0,0,,[CRASHING]
+Dialogue: 0,0:18:06.01,0:18:07.44,Default,,0,0,0,,>> OH, MAN, WE GOT OURSELVES A
+Dialogue: 0,0:18:07.48,0:18:10.01,Default,,0,0,0,,BARNBURNER HERE, DON'T WE?
+Dialogue: 0,0:18:10.05,0:18:11.88,Default,,0,0,0,,>> OH, I DON'T KNOW, MICHAEL.
+Dialogue: 0,0:18:11.91,0:18:13.38,Default,,0,0,0,,YES, WE FINALLY GRABBED THE
+Dialogue: 0,0:18:13.41,0:18:15.51,Default,,0,0,0,,BRASS RING, BUT ARE WE THE
+Dialogue: 0,0:18:15.55,0:18:17.28,Default,,0,0,0,,RICHER FOR IT, RICHER OF
+Dialogue: 0,0:18:17.31,0:18:18.71,Default,,0,0,0,,SPIRITS?
+Dialogue: 0,0:18:18.75,0:18:20.45,Default,,0,0,0,,I ASK YOU, MY FRIEND, WILL ALL
+Dialogue: 0,0:18:20.48,0:18:22.65,Default,,0,0,0,,THIS SUCCESS HELP US TRULY
+Dialogue: 0,0:18:22.68,0:18:26.08,Default,,0,0,0,,ACHIEVE HAPPINESS?
+Dialogue: 0,0:18:26.11,0:18:27.04,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:18:27.08,0:18:28.98,Default,,0,0,0,,>> I KNOW. ISN'T IT FABULOUS?
+Dialogue: 0,0:18:29.01,0:18:29.91,Default,,0,0,0,,COME ON.
+Dialogue: 0,0:18:29.95,0:18:33.95,Default,,0,0,0,,LET'S ROLL AROUND IN THE MONEY.
+Dialogue: 0,0:18:33.98,0:18:35.21,Default,,0,0,0,,>> PBBT!
+Dialogue: 0,0:18:35.25,0:18:36.58,Default,,0,0,0,,>> HA HA HA!
+Dialogue: 0,0:18:36.61,0:18:38.21,Default,,0,0,0,,>> HA HA HA!
+Dialogue: 0,0:18:38.25,0:18:42.18,Default,,0,0,0,,>> HA HA HA!
+Dialogue: 0,0:18:42.21,0:18:44.04,Default,,0,0,0,,>> THAT'S IT, BOY, JUST A LITTLE
+Dialogue: 0,0:18:44.08,0:18:46.11,Default,,0,0,0,,LOWER.
+Dialogue: 0,0:18:46.15,0:18:48.78,Default,,0,0,0,,>> HRRGH!
+Dialogue: 0,0:18:48.81,0:18:49.88,Default,,0,0,0,,THAT'S AS LOW AS YOU'RE GONNA
+Dialogue: 0,0:18:49.91,0:18:51.54,Default,,0,0,0,,GET, DOG, WITHOUT ME GETTING
+Dialogue: 0,0:18:51.58,0:18:52.98,Default,,0,0,0,,BUCK NAKED.
+Dialogue: 0,0:18:53.01,0:18:54.28,Default,,0,0,0,,>> [SHUDDER]
+Dialogue: 0,0:18:54.31,0:18:55.71,Default,,0,0,0,,ALL RIGHT. THIS'LL DO.
+Dialogue: 0,0:18:55.75,0:18:57.32,Default,,0,0,0,,START SWINGING ME.
+Dialogue: 0,0:18:57.35,0:18:59.45,Default,,0,0,0,,>> HNGH! RRGH!
+Dialogue: 0,0:19:14.78,0:19:16.21,Default,,0,0,0,,>> WHOA!
+Dialogue: 0,0:19:16.25,0:19:18.62,Default,,0,0,0,,SO...GOT ANYBODY ELSE FOR ME TO
+Dialogue: 0,0:19:18.65,0:19:21.08,Default,,0,0,0,,SMACK DOWN?
+Dialogue: 0,0:19:21.11,0:19:22.61,Default,,0,0,0,,>> [GROWL]
+Dialogue: 0,0:19:27.48,0:19:30.48,Default,,0,0,0,,[ROAR]
+Dialogue: 0,0:19:30.52,0:19:35.35,Default,,0,0,0,,>> OH, BOY.
+Dialogue: 0,0:19:35.38,0:19:36.73,Default,,0,0,0,,>> [ROAR]
+Dialogue: 0,0:19:42.65,0:19:44.00,Default,,0,0,0,,>> [YAWN]
+Dialogue: 0,0:19:49.25,0:19:50.48,Default,,0,0,0,,>> WHY ISN'T SHE FIGHTING?
+Dialogue: 0,0:19:50.52,0:19:51.59,Default,,0,0,0,,SHE SHOULD BE STEPPING UP FOR A
+Dialogue: 0,0:19:51.61,0:19:53.18,Default,,0,0,0,,BONE-CRUSHING THROTTLING TO END
+Dialogue: 0,0:19:53.21,0:19:54.81,Default,,0,0,0,,ALL THROTTLINGS.
+Dialogue: 0,0:19:54.85,0:19:55.85,Default,,0,0,0,,>> EH, MAYBE SHE HAS TO GO TO
+Dialogue: 0,0:19:55.88,0:19:56.95,Default,,0,0,0,,THE CAN.
+Dialogue: 0,0:19:56.98,0:19:58.05,Default,,0,0,0,,JUNE, BABY, YOU GOT TO GO TO THE
+Dialogue: 0,0:19:58.08,0:19:59.15,Default,,0,0,0,,CAN?
+Dialogue: 0,0:19:59.18,0:20:01.38,Default,,0,0,0,,>> OH, JUNIPER, WE HAVE GOT HALF
+Dialogue: 0,0:20:01.41,0:20:02.51,Default,,0,0,0,,THE KNOWN MAGICAL WORLD
+Dialogue: 0,0:20:02.55,0:20:03.58,Default,,0,0,0,,WATCHING.
+Dialogue: 0,0:20:03.61,0:20:05.31,Default,,0,0,0,,WE CAN'T JUST HAVE YOU JUST
+Dialogue: 0,0:20:05.35,0:20:08.08,Default,,0,0,0,,SITTING THERE.
+Dialogue: 0,0:20:08.11,0:20:11.88,Default,,0,0,0,,GET IN THERE AND FIGHT!
+Dialogue: 0,0:20:11.91,0:20:14.91,Default,,0,0,0,,>> [SLURP]
+Dialogue: 0,0:20:14.95,0:20:16.18,Default,,0,0,0,,OR WHAT?
+Dialogue: 0,0:20:16.21,0:20:18.28,Default,,0,0,0,,>> OR, DEAR HEART, YOUR YOUNGER
+Dialogue: 0,0:20:18.31,0:20:20.44,Default,,0,0,0,,SIBLING AND YOUR CANINE ADVISOR
+Dialogue: 0,0:20:20.48,0:20:22.48,Default,,0,0,0,,WILL MEET THEIR END IN A FIERY
+Dialogue: 0,0:20:22.52,0:20:25.42,Default,,0,0,0,,PIT OF MOLTEN ROCK.
+Dialogue: 0,0:20:25.45,0:20:30.12,Default,,0,0,0,,>> IS THAT RIGHT?
+Dialogue: 0,0:20:30.15,0:20:31.72,Default,,0,0,0,,>> WHERE'D THEY GO?
+Dialogue: 0,0:20:31.75,0:20:33.32,Default,,0,0,0,,>> OH, WELL, WE DECIDED TO
+Dialogue: 0,0:20:33.35,0:20:34.82,Default,,0,0,0,,CHANGE CHANNELS.
+Dialogue: 0,0:20:34.85,0:20:36.92,Default,,0,0,0,,>> SORRY, DUDES, BUT YOU'RE
+Dialogue: 0,0:20:36.95,0:20:38.52,Default,,0,0,0,,CANCELLED.
+Dialogue: 0,0:20:38.55,0:20:39.90,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:20:43.61,0:20:45.34,Default,,0,0,0,,>> OH, COME ON, RAY RAY.
+Dialogue: 0,0:20:45.38,0:20:46.58,Default,,0,0,0,,DON'T POUT.
+Dialogue: 0,0:20:46.61,0:20:47.64,Default,,0,0,0,,AREN'T YOU GLAD THINGS ARE BACK
+Dialogue: 0,0:20:47.68,0:20:48.65,Default,,0,0,0,,TO NORMAL?
+Dialogue: 0,0:20:48.68,0:20:49.91,Default,,0,0,0,,>> ARE YOU KIDDING ME?
+Dialogue: 0,0:20:49.95,0:20:51.08,Default,,0,0,0,,YOU'RE JUST THE PLAIN, OLD TE
+Dialogue: 0,0:20:51.11,0:20:52.48,Default,,0,0,0,,XUAN ZE NOW.
+Dialogue: 0,0:20:52.52,0:20:54.09,Default,,0,0,0,,THE DAYS OF JUNIPER LEE
+Dialogue: 0,0:20:54.11,0:20:56.48,Default,,0,0,0,,SUPERSTAR ARE OVER.
+Dialogue: 0,0:20:56.52,0:20:57.99,Default,,0,0,0,,>> THAT IS SO NOT TRUE.
+Dialogue: 0,0:20:58.01,0:20:59.41,Default,,0,0,0,,I'VE STILL GOT JUICE.
+Dialogue: 0,0:20:59.45,0:21:02.22,Default,,0,0,0,,>> JOAN!
+Dialogue: 0,0:21:02.25,0:21:04.12,Default,,0,0,0,,>> EH, YOU'RE DONE.
+Dialogue: 0,0:21:04.15,0:21:05.68,Default,,0,0,0,,SPEAKING OF ALL WASHED UP, WHERE
+Dialogue: 0,0:21:05.71,0:21:07.01,Default,,0,0,0,,EXACTLY DID YOU BANISH THOSE TV
+Dialogue: 0,0:21:07.05,0:21:08.75,Default,,0,0,0,,PRODUCER DORKS?
+Dialogue: 0,0:21:08.78,0:21:09.88,Default,,0,0,0,,>> OH, I BELIEVE THEY NOW
+Dialogue: 0,0:21:09.91,0:21:11.01,Default,,0,0,0,,INHABIT A PUNISHMENT OF THEIR
+Dialogue: 0,0:21:11.05,0:21:12.65,Default,,0,0,0,,OWN MAKING.
+Dialogue: 0,0:21:12.68,0:21:14.61,Default,,0,0,0,,>> AND, AS YOU CAN SEE, THE
+Dialogue: 0,0:21:14.65,0:21:16.32,Default,,0,0,0,,FOLIAGE OF THE NORWEGIAN PINE IS
+Dialogue: 0,0:21:16.35,0:21:18.05,Default,,0,0,0,,LOVELY WHEN CAST IN THE LIGHT OF
+Dialogue: 0,0:21:18.08,0:21:19.38,Default,,0,0,0,,THE EASTERN SUN.
+Dialogue: 0,0:21:19.41,0:21:21.04,Default,,0,0,0,,WOULDN'T YOU SAY SO, MIKE?
+Dialogue: 0,0:21:21.08,0:21:22.78,Default,,0,0,0,,>> OH, YEAH.
+Dialogue: 0,0:21:22.81,0:21:24.61,Default,,0,0,0,,THAT'S ONE GREAT-LOOKING TREE.
+Dialogue: 0,0:21:24.65,0:21:26.25,Default,,0,0,0,,I MIGHT JUST DIE.
+Dialogue: 0,0:21:26.28,0:21:28.55,Default,,0,0,0,,>> MICHAEL, PLEASE TRY AND SHOW
+Dialogue: 0,0:21:28.58,0:21:30.05,Default,,0,0,0,,SOME PROFESSIONALISM.
+Dialogue: 0,0:21:30.08,0:21:31.25,Default,,0,0,0,,>> PROFESSIONALISM?
+Dialogue: 0,0:21:31.28,0:21:32.35,Default,,0,0,0,,WE'RE BANISHED INSIDE A
+Dialogue: 0,0:21:32.38,0:21:33.35,Default,,0,0,0,,TELEVISION.
+Dialogue: 0,0:21:33.38,0:21:34.68,Default,,0,0,0,,>> EVEN STILL, IF YOU DON'T
+Dialogue: 0,0:21:34.71,0:21:35.74,Default,,0,0,0,,DISPLAY SOME LEVEL OF
+Dialogue: 0,0:21:35.78,0:21:37.45,Default,,0,0,0,,ENTHUSIASM, YOU CAN'T EXPECT TO
+Dialogue: 0,0:21:37.48,0:21:39.25,Default,,0,0,0,,MAINTAIN OUR VIEWERSHIP.
+Dialogue: 0,0:21:39.28,0:21:41.61,Default,,0,0,0,,>> VIEWERSHIP?
+Dialogue: 0,0:21:41.65,0:21:46.48,Default,,0,0,0,,>> [CROAK CROAK CROAK]
+Dialogue: 0,0:21:46.52,0:21:47.89,Default,,0,0,0,,>> AH, YOU SEE, CHAP?
+Dialogue: 0,0:21:47.91,0:21:48.88,Default,,0,0,0,,WE'VE CAPTURED THEIR
+Dialogue: 0,0:21:48.91,0:21:52.61,Default,,0,0,0,,IMAGINATION.
+Dialogue: 0,0:21:52.65,0:21:54.02,Default,,0,0,0,,>> [CROAK]
+Dialogue: 0,0:21:54.05,0:21:55.22,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:21:55.25,0:21:58.45,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:21:58.48,0:21:59.21,Default,,0,0,0,,>> IS HE IN YET?
+Dialogue: 0,0:21:59.25,0:21:59.95,Default,,0,0,0,,>> YES.
+Dialogue: 0,0:21:59.98,0:22:00.68,Default,,0,0,0,,>> YES?
+Dialogue: 0,0:22:00.71,0:22:01.34,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:22:01.38,0:22:02.01,Default,,0,0,0,,>> READY FOR THE STATE OF THE
+Dialogue: 0,0:22:02.05,0:22:02.68,Default,,0,0,0,,UNION?
+Dialogue: 0,0:22:02.71,0:22:03.34,Default,,0,0,0,,>> WRITING IT NOW.
+Dialogue: 0,0:22:03.38,0:22:04.01,Default,,0,0,0,,>> HE'S WRITING IT?
+Dialogue: 0,0:22:04.05,0:22:04.68,Default,,0,0,0,,>> NOW.
+Dialogue: 0,0:22:04.71,0:22:05.38,Default,,0,0,0,,>> YOU COULDN'T GET--I DON'T
+Dialogue: 0,0:22:05.41,0:22:06.04,Default,,0,0,0,,KNOW--HIS SPEECHWRITERS TO WRITE
+Dialogue: 0,0:22:06.08,0:22:06.75,Default,,0,0,0,,HIS SPEECH OR SOMETHING?
+Dialogue: 0,0:22:06.78,0:22:07.41,Default,,0,0,0,,>> SENIOR STAFF MEETING IN 5.
+Dialogue: 0,0:22:07.45,0:22:08.25,Default,,0,0,0,,>> WE'RE ON IT.
+Dialogue: 0,0:22:08.28,0:22:11.68,Default,,0,0,0,,>> GOOD MORNING, MR. PRESIDENT.
+Dialogue: 0,0:22:11.71,0:22:13.96,Default,,0,0,0,,>> [SCREECHING]
+Dialogue: 0,0:22:18.05,0:22:18.68,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:22:18.71,0:22:19.44,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:22:19.48,0:22:21.78,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:22:21.81,0:22:23.41,Default,,0,0,0,,>> BA BA BA BA BA.
